@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "colab-proxy-mcp": {
+      "type": "stdio",
+      "command": "C:/Users/rstak/AppData/Roaming/uv/tools/colab-mcp/Scripts/colab-mcp.exe",
+      "args": [],
+      "env": {}
+    }
+  }
+}
